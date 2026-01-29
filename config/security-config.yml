@@ -1,0 +1,6 @@
+security:
+  auth:
+    enabled: true
+    method: jwt
+  encryption:
+    enabled: true
